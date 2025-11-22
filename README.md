@@ -1,0 +1,1 @@
+# mnist-curation-project
